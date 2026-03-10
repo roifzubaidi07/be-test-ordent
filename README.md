@@ -2,34 +2,6 @@
 
 Aplikasi backend sederhana untuk seleksi Backend Developer PT. Orde Digital Intelektual.
 
-### Git – Inisialisasi & Push
-
-1. Inisialisasi repo (jika belum):
-   ```bash
-   git init
-   ```
-
-2. Tambahkan file:
-   ```bash
-   git add .
-   ```
-
-3. Commit pertama:
-   ```bash
-   git commit -m "Initial commit: Hospital backend API"
-   ```
-
-4. Tambahkan remote (ganti URL dengan repo kamu):
-   ```bash
-   git remote add origin https://github.com/username/be-test-ordent.git
-   ```
-
-5. Push ke branch `main`:
-   ```bash
-   git branch -M main
-   git push -u origin main
-   ```
-
 ---
 Studi kasus: **Rumah Sakit** dengan alur:
 - CRUD Dokter
